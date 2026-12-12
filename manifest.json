@@ -1,0 +1,8 @@
+{
+  "name": "스마트 출석 대시보드",
+  "short_name": "출석체크",
+  "start_url": "/smart-in-chek/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a"
+}
